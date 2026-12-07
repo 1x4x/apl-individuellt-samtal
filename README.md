@@ -29,3 +29,15 @@ Lexicon
 Bolidenvägen 14, 121 63, Stockholm | www.lexicon.se
 
  
+
+
+
+# Questions & my answers to them: 
+## 1. Berätta kort om dig själv, och dina relevanta IT-erfarenheter<br>
+x<br>
+## 2. Vad är du bra på? Personligen och kompetensmässigt?<br>
+x<br>
+## 3. Utöver det kompetensområde du nu studerar, har du ytterligare IT-kompetens-områden som skulle vara intressanta praktikmässigt för dig?<br>
+x<br>
+## 4. Vill du tillägga något?<br>
+x<br>
